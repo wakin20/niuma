@@ -1,7 +1,8 @@
+backup_config_files: true
 distribution_code_name: Weasel
 distribution_name: "小狼毫"
-distribution_version: 0.17.4
-install_time: "Sat Jan  3 21:04:35 2026"
-installation_id: "ebd18097-79f9-4710-a7f0-6302815c7703"
-rime_version: 1.16.1
-update_time: "Tue Feb  3 19:35:29 2026"
+distribution_version: 0.18.0.0
+install_time: "Sun Dec 20 13:16:04 2026"
+installation_id: "4cacb6b1-4733-45ed-87c1-5c3bea5b1288"
+rime_version: 1.18.0
+sync_dir: "D:\\App\\weasel\\user\\sync"

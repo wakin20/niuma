@@ -59,29 +59,6 @@ patch:
       author: "wakin20"
       shadow_color: 0x6b68635F
       text_color: 0xe8f3f6
-    minglun_light:
-      author: "朙倫"
-      back_color: 0xf5f6ffCC
-      border_color: 0xd7dcf7ff
-      candidate_text_color: 0x2a2f45ff
-      color_format: rgba
-      comment_text_color: 0x7a84bfff
-      hilited_back_color: 0xe2e7ffff
-      hilited_candidate_back_color: 0xcad3ffff
-      hilited_candidate_border_color: 0x7b8dffff
-      hilited_candidate_shadow_color: 0x00000014
-      hilited_candidate_text_color: 0x1b1f2aff
-      hilited_comment_text_color: 0x5c6ac5ff
-      hilited_label_color: 0x4b5ab0ff
-      hilited_mark_color: 0x6b7dffff
-      hilited_shadow_color: 0x0000001c
-      hilited_text_color: 0x1b1f2aff
-      label_color: 0x4b5ab0ff
-      name: "朙倫/light"
-      nextpage_color: 0x9099dfff
-      prevpage_color: 0x7d86d6ff
-      shadow_color: 0x00000029
-      text_color: 0x1b1f2aff
     minglun:
       name: "朙倫贈"
       color_format: rgba
@@ -104,6 +81,29 @@ patch:
       hilited_mark_color: 0xff7ad9ff
       nextpage_color: 0x7d88d5ff
       prevpage_color: 0x6a74ceff
+    touming:
+      author: "朙倫"
+      back_color: 0xF5F6FFB3
+      border_color: 0xD7DCF7B3
+      candidate_text_color: 0x2a2f45ff
+      color_format: rgba
+      comment_text_color: 0x7a84bfff
+      hilited_back_color: 0xE2E7FFB3
+      hilited_candidate_back_color: 0xCAD3FFB3
+      hilited_candidate_border_color: 0x7b8dffff
+      hilited_candidate_shadow_color: 0x00000014
+      hilited_candidate_text_color: 0x1b1f2aff
+      hilited_comment_text_color: 0x5c6ac5ff
+      hilited_label_color: 0x4b5ab0ff
+      hilited_mark_color: 0x6b7dffff
+      hilited_shadow_color: 0x0000001c
+      hilited_text_color: 0x1b1f2aff
+      label_color: 0x4b5ab0ff
+      name: "word"
+      nextpage_color: 0x9099DFB3
+      prevpage_color: 0x7D86D6B3
+      shadow_color: 0x00000029
+      text_color: 0x1b1f2aff  
     tintin:
       name: "丁丁／ Tintin"
       author: "Patricivs <ipatrickmac@me.com>"
@@ -119,20 +119,21 @@ patch:
       hilited_comment_text_color: 0xffffff
       hilited_candidate_back_color: 0x2164f1
   style:
-    color_scheme: minglun_light
+    color_scheme: touming
     color_scheme_dark: minglun
-    font_face: "楷体, 文津宋体 第0平面, 文津宋体 第2平面, 文津宋体 第3平面, newma, Noto Color Emoji"
+    font_face: "楷体, 文津宋体 第0平面, 文津宋体 第2平面, 文津宋体 第3平面, newma, TH-Tshyn-P0, Noto Color Emoji"
     font_point: 14
     comment_font_face: "霞鹜文楷 GB, newma"
     comment_font_point: 14
     label_font_face:
     label_font_point: 10
-    horizontal: true
     inline_preedit: true
+    preedit_type: composition
     label_format: "%s"
     mark_text: "🍀"
     layout:
       align_type: center
+      type: horizontal
       border_width: 0
       candidate_spacing: 10
       corner_radius: 10

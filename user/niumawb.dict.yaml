@@ -8214,6 +8214,7 @@ columns:
 区区	ara
 𢍌	ara
 欧式	araa
+菝葜	arad
 芹菜	arae
 某年某月	arae
 茱萸	arae
@@ -9613,6 +9614,7 @@ columns:
 荓	auaj
 𦺿	auaj
 蒹葭	auan
+薏苡	auan
 蓬门荜户	auao
 蒺藜	auat
 蘢蔥	auat
@@ -15365,7 +15367,6 @@ columns:
 䶹	bnht
 孔眼	bnhv
 也門	bnhv
-了些	bnhx
 也常	bni
 了清	bnig
 孔雀	bnih
@@ -18024,7 +18025,7 @@ columns:
 颈项	caad
 驱散	caae
 劲草	caaj
-柔荑花序	
+柔荑花序	caao
 驱邪	caat
 𮪢	caay
 𨚕	cab
@@ -48582,6 +48583,7 @@ columns:
 直譯	fhyl
 走高	fhym
 真迹	fhyo
+真义	fhyr
 真话	fhyt
 真話	fhyt
 真谛	fhyu
@@ -53102,7 +53104,6 @@ columns:
 𩇳	fqh
 远虑	fqha
 无虞	fqha
-𦧄	fqha
 无趣	fqhb
 顽皮	fqhc
 頑皮	fqhc
@@ -54306,7 +54307,7 @@ columns:
 博物洽闻	ftiu
 老生常谈	ftiy
 老生常談	ftiy
-才算是	ftj
+才是	ftj
 塲	ftj
 雾里	ftjf
 𡐙	ftjf
@@ -54590,6 +54591,7 @@ columns:
 	fud
 喜新厭舊	fuda
 𰤬	fudb
+无辣不欢	fudc
 无颜面对	fudc
 增大	fudd
 增長	fude
@@ -92690,6 +92692,7 @@ IP地址	ipff
 蝆	jhg
 𧉀	jhg
 𧊁	jhg
+𦧄	jhga
 冒顿	jhgb
 𣋭	jhgb
 早到	jhgc
@@ -117787,6 +117790,7 @@ IP地址	ipff
 𢅚	mhsj
 𢃿	mhsl
 由此可见	mhsm
+肉眼可见	mhsm
 𢅙	mhsm
 𢅭	mhsm
 帽檐	mhsq
@@ -142666,6 +142670,7 @@ IP地址	ipff
 守护	pfro
 窥探	pfrp
 窺探	pfrp
+祛魅	pfrq
 被动的	pfrq
 衬托	pfrt
 守势	pfrv
@@ -172226,6 +172231,7 @@ IP地址	ipff
 接駁	ruco
 接驳	rucr
 拦	rud
+無辣不歡	ruda
 掷	rudb
 反差太大	rudd
 拉套	rudd
@@ -185017,7 +185023,6 @@ IP地址	ipff
 西方的标准	syru
 极高的评价	syrw
 核批	syrx
-西方的议论	syry
 㰚	syry
 𭩚	syry
 核查	sys
@@ -185027,6 +185032,7 @@ IP地址	ipff
 𪴦	sysf
 𩰩	sysf
 核酸	sysg
+杭椒	sysh
 核查	sysj
 𫻓	sysn
 核桃	sysq
@@ -195691,6 +195697,7 @@ IP地址	ipff
 饩	trnn
 犔	trno
 𤐏	trno
+重制版	trnr
 臭氧層	trnu
 我心	trny
 𥷘	trny
@@ -215115,6 +215122,7 @@ IP地址	ipff
 𡣲	vpd
 館長	vpde
 𡡪	vpde
+既视感	vpdg
 退还	vpdh
 退耕	vpdi
 𩟩	vpdi
@@ -239201,8 +239209,6 @@ IP地址	ipff
 𣬄	xxwv
 经纪人	xxww
 比价	xxww
-缘份	xxww
-緣份	xxww
 幾人	xxww
 綠化	xxwx
 繼發	xxwx
@@ -255525,6 +255531,7 @@ m³	zlfm
 ™	zsb
 😷	zsb
 🤕	zsb
+⁝	zsd
 🤓	zsd
 á	zsda
 à	zsda

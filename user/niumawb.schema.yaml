@@ -10,9 +10,9 @@ schema:
   description: |
     三码定字 取码直观 重码率低 大字符集
   dependencies:
-#    - niuma_spelling
-#    - terra_pinyin
-#    - stroke
+    - niuma_spelling
+    - terra_pinyin
+    - stroke
   icon: niuma.ico
   ascii_icon: en.ico
   full_icon: full.ico
@@ -26,17 +26,16 @@ switches:
       - niuma_chaifen.off
       - niuma_chaifen.lv1
       - niuma_chaifen.lv2
-      - niuma_chaifen.lv3
     reset: 0
-    states: [ 〇注解, 一重注解, 二重注解, 三重注解 ]
+    states: [ 〇注解, 一重注解, 二重注解 ]
   - name: uninfo
     states: [ 〇, JU ] 
   - name: pinyin
     states: [ 形, 音 ]
   - name: emoji
     states: [ 🈚️, 🈶️ ]
-  - name: CJK2SmallSeal
-    states: [ ]
+  - name: Seal
+    states: [ 正, 篆 ]
   - name: ascii_mode
     reset: 1
     states: [ 中, En ]
@@ -66,7 +65,7 @@ engine:
   translators:
     - punct_translator
     - table_translator
-    - lua_translator@*number_translator
+    - lua_translator@*number_conversion
     - lua_translator@*shijian
     - lua_translator@*unicode
     - reverse_lookup_translator
@@ -78,7 +77,7 @@ engine:
     - lua_filter@*unicode_info     
     - simplifier@emoji
     - simplifier@pinyin
-    - simplifier@CJK2SmallSeal
+    - simplifier@lSeal
     - uniquifier
 
 schema_name: 
@@ -143,9 +142,9 @@ pinyin:
     - 'xform/;/ /'
   tips: all
 
-CJK2SmallSeal:
-  option_name: CJK2SmallSeal
-  opencc_config: CJK2SmallSeal.json
+Seal:
+  option_name: Seal
+  opencc_config: s2zhuan.json
   show_in_comment: true
   tips: all
   
@@ -161,6 +160,7 @@ key_binder:
     - { when: has_menu, accept: "Control+Shift+E", toggle: emoji }
     - { when: has_menu, accept: "Control+Shift+P", toggle: pinyin }
     - { when: has_menu, accept: "Control+Shift+U", toggle: uninfo }
+    - { when: has_menu, accept: "Control+Shift+Z", toggle: seal }
 
 recognizer:
   import_preset: default
