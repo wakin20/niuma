@@ -101,7 +101,7 @@ if "%uninstall_choice%"=="1" (
   echo 即将开始安全卸载。
   timeout /t 1 /nobreak >nul
   goto :uninstall
-) else if /i "%install_choice%"=="m" (
+) else if /i "%uninstall_choice%"=="m" (
   goto main_menu
 ) else (
   echo 无效的选择，请重新选择.
@@ -140,9 +140,7 @@ if "%main_choice%"=="1" (
 "%WEASEL%\WeaselSetup.exe" /u
 reg DELETE HKEY_CURRENT_USER\Software\Rime /f >nul 2>nul
 reg DELETE HKLM\Software\Microsoft\Windows\CurrentVersion\Run\ /v WeaselServer /f >nul 2>nul
-rmdir  /s /q  "%WEASEL%\user"
-md "%WEASEL%\user"
-xcopy /E "%WEASEL%\user_default\*" "%WEASEL%\user" >nul 2>nul
+echo 当前目录没有 user_default，已跳过删除用户数据。
 echo 危险卸载完成！
 if "%main_choice%"=="1" (
   goto :install
@@ -161,9 +159,9 @@ del /q "%WEASEL%\user\user.yaml" >nul 2>nul
 reg ADD HKEY_CURRENT_USER\Software\Rime\Weasel /v RimeUserDir /d "%WEASEL%\user" >nul 2>nul
 reg ADD HKEY_CURRENT_USER\Software\Rime\Weasel /v Hant /t REG_DWORD /d 0 >nul 2>nul
 reg ADD HKEY_CURRENT_USER\Software\Rime\Weasel\Updates /v CheckForUpdates /d 0 >nul 2>nul
-"%WEASEL%\WeaselSetup.exe" /i
+"%WEASEL%\WeaselSetup.exe" /i /userdir:"%WEASEL%\user"
 "%WEASEL%\WeaselDeployer.exe" /install
-reg ADD HKLM\Software\Microsoft\Windows\CurrentVersion\Run /v WeaselServer /d "%WEASEL%\WeaselServer.exe" /f >nul 2>nul
+reg ADD HKCU\Software\Microsoft\Windows\CurrentVersion\Run /v WeaselServer /d "%WEASEL%\WeaselServer.exe" /f >nul 2>nul
 start "" "%WEASEL%\WeaselServer.exe"
 echo 安装完成
 goto :goback
